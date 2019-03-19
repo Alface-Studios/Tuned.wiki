@@ -1,6 +1,8 @@
-Alimentos | Preço
---------- | ------:
-Arroz     | R$ 10
-Feijão    | R$ 8
-Batata    | R$ 7
-Macarrão  | R$ 8
+Aplicações Existentes : 
+
+Nome| Localização |  Spotify | Instagram | Aspecto diferenciador | Observação
+--------- | ------| ------| ------| ------| ------
+Tinder | Raio | Uma música | Sim |lala |lala
+Hppn | Raio | Uma música | Sim |lala |lala
+Bumble | Raio | Uma música | Sim |lala |lala
+SKOUT | Raio | Uma música | Sim |lala |lala
